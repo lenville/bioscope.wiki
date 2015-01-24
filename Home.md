@@ -1,3 +1,4 @@
 Welcome to the bioscope wiki!
 
-* [开发栈](https://github.com/lenville/bioscope/wiki/%E5%BC%80%E5%8F%91%E6%A0%88)
+* [开发栈](https://github.com/lenville/bioscope/wiki/开发栈)
+* [语言学习](https://github.com/lenville/bioscope/wiki/语言学习)
