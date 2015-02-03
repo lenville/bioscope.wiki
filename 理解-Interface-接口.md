@@ -62,4 +62,5 @@ func g(something interface{}) int {
 5. 接口定义为一个方法的集合, 方法包含实际的代码. 一个接口就是定义, 而方法就是实现. 因此, 接受者不能定义为接口类型, 这样做的话会引起 invalid receiver type ... 的编译器错误
 6. 接口命名, 根据规则, 单方法接口命名为方法名加上 -er 后缀: Reader, Writer, Formatter等.
 7. [Go不能(隐式)转换为slice](https://groups.google.com/forum/#!topic/golang-nuts/Il-tO1xtAyE)
-8. 
+8. 自省和反射
+> 这部分比较难, 暂时隐约知道怎么操作, 但是讲不明白, 后面再补
